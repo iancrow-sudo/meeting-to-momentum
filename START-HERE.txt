@@ -1,0 +1,13 @@
+Meeting to Momentum     |     Thursday 17 December 2026
+AI captures. Humans validate.
+
+Extract the entire folder. Open index.html in Edge or Chrome. Choose a chapter and press Play. Captions and expandable transcripts are included. If your browser restricts local playback, open Before.mp4, During.mp4 and After.mp4 in a media player with subtitle support. Each has a matching WebVTT file.
+
+For the room, choose either PowerPoint theme. In Slide Show, select the video on slides 2–4. Use the HTML guide for captions if PowerPoint does not display them. Rehearse sound and captions on the presentation PC. Slide 5 asks the group to correct a draft. Slide 6 addresses risk. Slide 7 invites pilot feedback.
+
+These are simulated meetings with illustrative dates. The later timer request changes the original agenda. Ask what the team will shorten or reschedule. The correction exercise is hypothetical. Check local policy before transcription or recording. Verify licence, supported meeting type, recap access, timer behaviour and Planner sync with your pilot account. Post-meeting prompts require transcription. No measured YVW time saving is claimed.
+
+Clipchamp narration edition. Before 1:05, During 1:05, After 0:44. Films use the supplied voiceovers and original instrumental music. YVW brand approval remains unverified.
+
+Reference
+https://support.microsoft.com/en-us/teams/copilot/facilitator-in-microsoft-teams-meetings

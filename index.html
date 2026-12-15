@@ -1,0 +1,58 @@
+<!doctype html><html lang="en-AU"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Meeting to Momentum | YVW</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#02102a url(dark-background.png) center/cover fixed;color:white;font:18px/1.52 Arial;--a:#98eed4}body.light{background:#fffcf6 url(light-background.png) center/cover fixed;color:#08244a;--a:#00624c}
+main{width:min(1140px,91%);margin:auto;padding:3vh 0 8vh}header,nav{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}header{justify-content:space-between}header img{width:116px;border-radius:7px}h1{font-size:clamp(36px,6vw,78px);line-height:1.06;letter-spacing:-.05em;margin:4vh 0 8px}h2{font-size:32px;line-height:1.1;letter-spacing:-.03em;margin:8px 0 22px}p{margin:0 0 1em}button,a,summary{color:inherit;cursor:pointer;font:inherit}button{background:none;padding:7px 0;border:0;border-bottom:2px solid transparent}button[aria-pressed=true],summary,b,a{color:var(--a)}button[aria-pressed=true]{border-color:currentColor}button:hover{text-decoration:underline}section{display:grid;grid-template-columns:1.7fr 1fr;gap:4%;margin:24px 0}video{width:100%;aspect-ratio:16/9;background:black;border-radius:12px}small{font-size:15px}details{padding:15px 0;border-top:1px solid #8796a877;max-width:850px}details p{margin:14px 0}article{background:#03132bec;padding:22px;color:white;border-radius:12px;--a:#98eed4}article p{font-size:17px}footer{padding-top:24px;display:flex;gap:24px;flex-wrap:wrap}@media(max-width:820px){section{display:block}article{margin-top:15px}}
+#replay{font-size:15px;color:var(--a);margin-left:auto}
+@keyframes floatIn{
+ from{opacity:0;transform:translate3d(0,26px,0)}
+ to{opacity:1;transform:translate3d(0,0,0)}
+}
+@media (prefers-reduced-motion:no-preference){
+ main.entering>header,main.entering>h1,main.entering>p,main.entering>nav,
+ main.entering>section>div:first-child,main.entering>details,main.entering>footer,
+ #info article{animation:floatIn .82s cubic-bezier(.2,.8,.2,1) backwards}
+ main.entering>header{animation-duration:.6s}
+ main.entering>h1{animation-delay:.12s}
+ main.entering>p{animation-delay:.27s}
+ main.entering>nav{animation-delay:.39s}
+ main.entering>section>div:first-child{animation-delay:.49s}
+ #info article{animation-duration:.54s}
+ main.entering #info article{animation-delay:.61s;animation-duration:.82s}
+ main.entering>details,main.entering>footer{animation-delay:.72s}
+}
+@media (prefers-reduced-motion:reduce){#replay{display:none}}
+</style><main><header><img src="brand.png" alt="Yarra Valley Water"><button onclick="document.body.classList.toggle('light');this.textContent=document.body.classList.contains('light')?'Dark theme':'Light theme'">Light theme</button><button id="replay" type="button">Replay intro</button></header>
+<h1>Meeting to Momentum</h1><p>AI captures. Humans validate.</p>
+<nav aria-label="Films"><button>Before · 1:05</button><button>During · 1:05</button><button>After · 0:44</button></nav>
+<section><div><video controls playsinline aria-label="Facilitator demonstration"></video><small>Teams simulation with fictional participants. Select CC for English captions.</small></div><div id=info aria-live=polite></div></section>
+<details><summary>Read the transcript</summary><div id=scriptText></div></details>
+<details><summary>Try the 45-minute agenda</summary><p>Ask Copilot to draft an agenda for a team retro on handovers. Specify the meeting length and the decision you need. Review the draft and paste it into the invite under the heading “Agenda”.</p><ol><li>Welcome and purpose (3 minutes)</li><li>What went well (10 minutes)</li><li>What slowed us down (15 minutes)</li><li>What to try next (12 minutes)</li><li>Confirm owners and dates (5 minutes)</li></ol></details>
+<details><summary>Check the AI draft together</summary><p>“Everyone will use the checklist permanently.” The team agreed to test it for two weeks. What would you change?</p><button onclick="this.nextElementSibling.hidden=false;this.hidden=true">Show one possible correction</button><p hidden>Sam will trial the handover checklist for two weeks. Alex will bring the results to the next retro. Confirm both names and the review date before sharing.</p></details>
+<details><summary>Access, privacy and limitations</summary><p>Turning on Facilitator requires an eligible Copilot licence. Meeting type, participant roles and YVW settings affect access. Check who can read the notes. Explain transcription and follow local policy. Post-meeting prompts require transcription. Recording is separate.</p><p>Verify decisions and owners before sending. If task sync is available, check the destination and permissions first. Otherwise enter agreed actions manually. If Facilitator is unavailable, nominate a note-taker and use the same review process.</p><a href="https://support.microsoft.com/en-us/teams/copilot/facilitator-in-microsoft-teams-meetings">Microsoft’s Facilitator guide</a></details>
+<footer><a href="Momentum-dark.pptx">Dark PowerPoint</a><a href="Momentum-light.pptx">Light PowerPoint</a></footer></main>
+<script>
+const captions={"Before": "WEBVTT\n\n00:00:00.460 --> 00:00:04.285\nA productive meeting starts\nbefore anyone joins.\n\n00:00:04.330 --> 00:00:08.695\nLet's open the Teams calendar\nand select New meeting.\n\n00:00:08.740 --> 00:00:10.785\nGive your meeting a clear title,\n\n00:00:10.830 --> 00:00:14.705\ninvite your attendees and\nchoose a suitable time.\n\n00:00:14.750 --> 00:00:16.505\nMeeting in person as well?\n\n00:00:16.550 --> 00:00:20.395\nSearch for an available room\nand add it to your invitation.\n\n00:00:20.440 --> 00:00:22.955\nNow, let's bring in Copilot.\n\n00:00:23.000 --> 00:00:27.135\nAsk it to draft an agenda based\non your meeting objectives.\n\n00:00:27.180 --> 00:00:31.165\nReview the suggested topics\nand allocate time to each one.\n\n00:00:31.210 --> 00:00:35.935\nFacilitator can use this agenda to\nhelp keep your meeting on track.\n\n00:00:35.980 --> 00:00:38.465\nNext, open Meeting options,\n\n00:00:38.510 --> 00:00:41.105\nselect Copilot and other AI,\n\n00:00:41.150 --> 00:00:43.825\nand switch on Facilitator.\n\n00:00:43.870 --> 00:00:45.985\nChoose During and after the meeting\n\n00:00:46.030 --> 00:00:48.745\nif you'd like to refer back\nto the discussion later.\n\n00:00:48.790 --> 00:00:51.355\nThis requires transcription.\n\n00:00:51.400 --> 00:00:55.945\nCheck who can present, record\nand access the transcript.\n\n00:00:55.990 --> 00:00:58.815\nApply your settings,\nreview the invitation,\n\n00:00:58.860 --> 00:01:01.315\nand you're ready to send.\n\n00:01:01.360 --> 00:01:03.465\nNow, let's join the meeting.\n\n", "During": "WEBVTT\n\n00:00:00.460 --> 00:00:03.605\nAlex, Priya and Sam are ready to start.\n\n00:00:03.650 --> 00:00:06.755\nCharlie will join them in a few minutes.\n\n00:00:06.800 --> 00:00:09.605\nAlex explains how the\nteam will use the notes.\n\n00:00:09.650 --> 00:00:12.965\nOnce everyone's comfortable,\nhe starts transcription.\n\n00:00:13.010 --> 00:00:15.545\nRecording is a separate choice.\n\n00:00:15.590 --> 00:00:18.095\nThere's the agenda from the invitation.\n\n00:00:18.140 --> 00:00:22.065\nFacilitator shows how much time\nthe team has for each topic,\n\n00:00:22.110 --> 00:00:25.115\nso Alex can focus on the discussion.\n\n00:00:25.160 --> 00:00:27.265\nPriya thinks they need a little longer.\n\n00:00:27.310 --> 00:00:29.495\nIn the meeting chat, she tags Facilitator\n\n00:00:29.540 --> 00:00:32.485\nand asks for a fifteen-minute timer.\n\n00:00:32.530 --> 00:00:35.185\nEveryone can see the countdown.\n\n00:00:35.230 --> 00:00:38.185\nAlex wants to make sure they\nagree on who's doing what.\n\n00:00:38.230 --> 00:00:43.345\nHe asks Facilitator to add five minutes\nto the agenda for assigning actions.\n\n00:00:43.390 --> 00:00:44.815\nCharlie's just joined.\n\n00:00:44.860 --> 00:00:47.905\nHe opens Copilot and asks privately,\n\n00:00:47.950 --> 00:00:49.405\n\u201cWhat have I missed?\u201d\n\n00:00:49.450 --> 00:00:53.455\nHe reads the summary while\nthe conversation carries on.\n\n00:00:53.500 --> 00:00:55.925\nNow Charlie has a suggestion.\n\n00:00:55.970 --> 00:01:00.325\nWhat if every handover named the person\ntaking over and their next step?\n\n00:01:00.370 --> 00:01:03.715\nFacilitator captures the\nidea for the team to review.\n\n", "After": "WEBVTT\n\n00:00:00.460 --> 00:00:01.835\nThe meeting's over.\n\n00:00:01.880 --> 00:00:05.975\nLet's check what the team agreed\nto and what happens next.\n\n00:00:06.020 --> 00:00:09.045\nOpen the meeting chat and select Recap.\n\n00:00:09.090 --> 00:00:14.605\nHere you'll find the available notes,\nsummary, transcript and recording.\n\n00:00:14.650 --> 00:00:16.525\nWas the change permanent?\n\n00:00:16.570 --> 00:00:18.135\nAlex checks with the team.\n\n00:00:18.180 --> 00:00:22.385\nThey agreed to a two-week trial,\nso he corrects the notes.\n\n00:00:22.430 --> 00:00:25.405\nCheck each action has an\nowner and a due date.\n\n00:00:25.450 --> 00:00:27.695\nIf you're using Planner,\nconfirm the destination\n\n00:00:27.740 --> 00:00:30.925\nbefore selecting Accept to sync.\n\n00:00:30.970 --> 00:00:33.975\nAlex books a short follow-up\nfor the next sprint.\n\n00:00:34.020 --> 00:00:37.665\nThat's when the team will decide\nwhether to keep the change.\n\n00:00:37.710 --> 00:00:39.385\nMeeting to Momentum.\n\n00:00:39.430 --> 00:00:42.815\nFacilitator captures. Humans validate.\n\n"},v=document.querySelector('video'),buttons=[...document.querySelectorAll('nav button')],steps=[
+['Before','What needs to change?','Ask Copilot to draft a timed agenda for a 45-minute retro. Leave five minutes to agree actions.','In Teams Calendar, create the meeting and add the agenda. Enable Facilitator in meeting options. Check access before sending.'],
+['During','Who needs more time?','In meeting chat, try “@Facilitator, start a 15-minute timer.” Agree which topic can wait.','Ask Facilitator to add five minutes for action owners. Joining late? Ask Copilot privately what you missed.'],
+['After','What did we agree?','Open Recap from meeting chat. Check the summary against what the group actually decided.','Was it a trial or a permanent change? Confirm the wording, owners and dates together before sharing or syncing tasks.']]
+let url
+function select(i){let [n,q,a,b]=steps[i];buttons.forEach((x,k)=>x.setAttribute('aria-pressed',k===i));v.pause();v.replaceChildren();v.src=n+'.mp4';v.poster=n+'.jpg';let tr=document.createElement('track');tr.kind='captions';tr.label='English';tr.srclang='en';tr.default=true;if(url)URL.revokeObjectURL(url);tr.src=url=URL.createObjectURL(new Blob([captions[n]],{type:'text/vtt'}));v.append(tr);tr.track.mode='showing';v.load()
+document.getElementById('info').innerHTML='<article><h2>'+q+'</h2><p>'+a+'</p><p>'+b+'</p></article>'
+document.getElementById('scriptText').innerHTML=captions[n].trim().split(/\n\n/).slice(1).map(x=>'<p>'+x.split('\n').slice(1).join(' ')+'</p>').join('')}
+buttons.forEach((b,i)=>b.onclick=()=>select(i));select(0)
+
+const page=document.querySelector('main'),replay=document.getElementById('replay');
+let endIntro;
+function finishIntro(){clearTimeout(endIntro);page.classList.remove('entering')}
+function playIntro(){
+ finishIntro();
+ if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ void page.offsetWidth;
+ page.classList.add('entering');
+ endIntro=setTimeout(finishIntro,1600);
+}
+replay.addEventListener('click',playIntro);
+buttons.forEach(b=>b.addEventListener('click',finishIntro,true));
+v.addEventListener('play',finishIntro);
+playIntro();
+</script></html>
